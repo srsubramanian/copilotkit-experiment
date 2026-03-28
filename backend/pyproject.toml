@@ -1,0 +1,17 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "CopilotKit Python backend with LangGraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "copilotkit==0.1.83",
+    "ag-ui-langgraph[fastapi]>=0.0.27",
+    "fastapi>=0.115.12",
+    "langchain>=1.0.1",
+    "langchain-openai>=1.0.1",
+    "langgraph>=1.0.1,<1.1.0",
+    "python-dotenv>=1.0.0",
+    "uvicorn>=0.34.0",
+    "pydantic>=2.0.0,<3.0.0",
+]
